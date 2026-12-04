@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_1c694a33e3cf31ae6b99718b7af1bd2d {
+                #map_ee4e535d0004b8472a088c7147e1250e {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -56,20 +56,34 @@
     
 <div id="recency-control" style="
     position: fixed;
-    bottom: 24px;
-    left: 24px;
+    top: 24px;
+    right: 24px;
     z-index: 9999;
     background: white;
     padding: 12px 16px;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.25);
     font-family: sans-serif;
-    min-width: 200px;
+    min-width: 210px;
 ">
     <div style="font-weight: 600; font-size: 13px; margin-bottom: 6px;">
         Sightings Window: <span id="recency-label">Last 5 days</span>
     </div>
-    <input id="recency-slider" type="range" min="0" max="3" value="1" step="1" style="width: 100%; cursor: pointer;">
+    <input id="recency-slider" list="recency-ticks" type="range"
+           min="0" max="3" value="1" step="1"
+           style="width: 100%; cursor: pointer; margin: 0;">
+    <datalist id="recency-ticks">
+        <option value="0" label="2d"></option><option value="1" label="5d"></option><option value="2" label="10d"></option><option value="3" label="20d"></option>
+    </datalist>
+    <div style="
+        display: flex;
+        justify-content: space-between;
+        font-size: 11px;
+        color: #555;
+        margin-top: 4px;
+    ">
+        <span>2d</span><span>5d</span><span>10d</span><span>20d</span>
+    </div>
 </div>
 
 <script>
@@ -79,7 +93,7 @@
     const windowKeys = ["2", "5", "10", "20"];
 
     function initSlider() {
-        const mapObj = window["map_1c694a33e3cf31ae6b99718b7af1bd2d"];
+        const mapObj = window["map_ee4e535d0004b8472a088c7147e1250e"];
         if (!mapObj) {
             setTimeout(initSlider, 50);
             return;
@@ -124,14 +138,14 @@
 })();
 </script>
     
-            <div class="folium-map" id="map_1c694a33e3cf31ae6b99718b7af1bd2d" ></div>
+            <div class="folium-map" id="map_ee4e535d0004b8472a088c7147e1250e" ></div>
         
 </body>
 <script>
     
     
-            var map_1c694a33e3cf31ae6b99718b7af1bd2d = L.map(
-                "map_1c694a33e3cf31ae6b99718b7af1bd2d",
+            var map_ee4e535d0004b8472a088c7147e1250e = L.map(
+                "map_ee4e535d0004b8472a088c7147e1250e",
                 {
                     center: [22.3193, 114.1694],
                     crs: L.CRS.EPSG3857,
@@ -148,7 +162,7 @@
 
         
     
-            var tile_layer_18c0fa555ee4bd23280c4bb40da5161e = L.tileLayer(
+            var tile_layer_773b54e7fe7cb0c1e1b110da62c804f3 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -165,7 +179,7 @@
             );
         
     
-            tile_layer_18c0fa555ee4bd23280c4bb40da5161e.addTo(map_1c694a33e3cf31ae6b99718b7af1bd2d);
+            tile_layer_773b54e7fe7cb0c1e1b110da62c804f3.addTo(map_ee4e535d0004b8472a088c7147e1250e);
         
 </script>
 </html>
