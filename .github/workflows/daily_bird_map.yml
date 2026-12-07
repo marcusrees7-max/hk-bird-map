@@ -1,0 +1,30 @@
+name: Daily HK Bird Map Update
+
+on:
+  schedule:
+    - cron: "0 22 * * *" # 06:00 AM HKT daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-map:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install pandas requests folium
+
+      - name: Run daily sightings and map update
+        env:
+          EBIRD_API_KEY: ${{ secrets.EBIRD_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python update_map.py
