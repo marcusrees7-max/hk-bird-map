@@ -1,0 +1,187 @@
+Row #,Taxon Order,Category,Common Name,Scientific Name,Count,Location,S/P,Date,LocID,SubID,Exotic,Countable
+1,32100,species,Olive-backed Pipit,Anthus hodgsoni,,Lung Fu Shan Country Park 龍虎山郊野公園,HK-,28 Nov 2026,L5114081,S413930613,,1
+2,25030,species,Alström's Warbler,Phylloscopus soror,,Lung Fu Shan Country Park 龍虎山郊野公園,HK-,25 Nov 2026,L5114081,S413209656,,1
+3,25034,species,Greenish Warbler,Phylloscopus trochiloides,,Po Shan Road East,HK-,21 Nov 2026,L4829168,S412277920,,1
+4,32121,species,Siberian Pipit,Anthus japonicus,,Shing Mun Reservoir 城門水塘,HK-,15 Nov 2026,L4072111,S410671657,,1
+5,29841,species,Daurian Redstart,Phoenicurus auroreus,,Shing Mun Reservoir 城門水塘,HK-,15 Nov 2026,L4072111,S410673595,,1
+6,24697,species,Black Bulbul,Hypsipetes leucocephalus,,Shing Mun Reservoir 城門水塘,HK-,15 Nov 2026,L4072111,S410676687,,1
+7,24629,species,Chestnut Bulbul,Hemixos castanonotus,,Shing Mun Reservoir 城門水塘,HK-,15 Nov 2026,L4072111,S410673013,,1
+8,26665,species,Blue-winged Minla,Actinodura cyanouroptera,,shing mun,HK-,15 Nov 2026,L79701511,S410668127,N,1
+9,24640,species,Mountain Bulbul,Ixos mcclellandii,,shing mun,HK-,15 Nov 2026,L79701511,S410672173,,1
+10,7702,species,Chinese Egret,Egretta eulophotes,,shing mun,HK-,15 Nov 2026,L79701511,S410669588,,1
+11,29682,species,Red-flanked Bluetail,Tarsiger cyanurus,,Prince's Terrace,HK-,11 Nov 2026,L59300091,S410300003,,1
+12,7824,species,Purple Heron,Ardea purpurea,,Hong Kong Wetland Park 香港濕地公園,HK-,09 Nov 2026,L2274752,S409232232,,1
+13,7452,species,Great Cormorant,Phalacrocorax carbo,,Hong Kong Wetland Park 香港濕地公園,HK-,09 Nov 2026,L2274752,S409231777,,1
+14,7588,species,Black-faced Spoonbill,Platalea minor,,New Territories,HK-,09 Nov 2026,L79505560,S409240621,,1
+15,6177,species,Marsh Sandpiper,Tringa stagnatilis,,New Territories,HK-,09 Nov 2026,L79505560,S409233752,,1
+16,486,species,Garganey,Spatula querquedula,,New Territories,HK-,09 Nov 2026,L79505560,S409232914,,1
+17,25041,species,Two-barred Warbler,Phylloscopus plumbeitarsus,,up bit,HK-,08 Nov 2026,L79455761,S408860597,,1
+18,24910,species,Yellow-browed Warbler,Phylloscopus inornatus,,up bit,HK-,08 Nov 2026,L79455761,S408859132,,1
+19,2046,species,Oriental Turtle-Dove,Streptopelia orientalis,,shan,HK-,07 Nov 2026,L79413502,S408547337,,1
+20,29899,species,Amur Stonechat,Saxicola stejnegeri,,"17 Jockey Club Road, New Territories",HK-,01 Nov 2026,L79243242,S407226490,,1
+21,6879,species,Little Grebe,Tachybaptus ruficollis,,"17 Jockey Club Road, New Territories",HK-,01 Nov 2026,L79243242,S407228723,,1
+22,5815,species,Pied Avocet,Recurvirostra avosetta,,"17 Jockey Club Road, New Territories",HK-,01 Nov 2026,L79243242,S407225522,,1
+23,625,species,Green-winged Teal,Anas crecca,,"17 Jockey Club Road, New Territories",HK-,01 Nov 2026,L79243242,S407230252,,1
+24,606,species,Northern Pintail,Anas acuta,,"17 Jockey Club Road, New Territories",HK-,01 Nov 2026,L79243242,S407231473,,1
+25,509,species,Northern Shoveler,Spatula clypeata,,"17 Jockey Club Road, New Territories",HK-,01 Nov 2026,L79243242,S407229326,,1
+26,8629,species,Eastern Buzzard,Buteo japonicus,,Prince's Terrace,HK-,01 Nov 2026,L59300091,S406966158,,1
+27,6169,species,Green Sandpiper,Tringa ochropus,,long v,HK-,01 Nov 2026,L79242388,S407218962,,1
+28,6140,species,Common Snipe,Gallinago gallinago,,long valley,HK-,01 Nov 2026,L79242915,S407223280,,1
+29,31916,species,Gray Wagtail,Motacilla cinerea,,central kwai fong park,HK-,25 Oct 2026,L78978863,S405210527,,1
+30,22021,species,Gray-headed Canary-Flycatcher,Culicicapa ceylonensis,,"Mount Davis Road, Hong Kong Island",HK-,20 Oct 2026,L78814894,S403962112,,1
+31,25378,species,Eurasian Blackcap,Sylvia atricapilla,,"Triq ta Wied is-Sewda, Ħal Qormi, Reġjun Punent",MT-,17 Oct 2026,L78769734,S403627615,,1
+32,25480,species,Spectacled Warbler,Curruca conspicillata,,comino,MT-,15 Oct 2026,L78613753,S402538163,,1
+33,27999,species,Spotless Starling,Sturnus unicolor,,"2 Via Trento, Siracusa, Sicilia",IT-82,14 Oct 2026,L78572695,S402210480,,1
+34,31790,species,Spanish Sparrow,Passer hispaniolensis,,"42 Via della Amalfitania, Siracusa, Sicilia",IT-82,13 Oct 2026,L78549042,S402059300,,1
+35,32803,species,European Goldfinch,Carduelis carduelis,,"6 Foro Vittorio Emanuele II, Siracusa, Sicilia",IT-82,13 Oct 2026,L78537598,S401931940,,1
+36,554,species,Mallard,Anas platyrhynchos,,"38 Via Pardo, Catania, Sicilia",IT-82,11 Oct 2026,L78465445,S401403505,,1
+38,8606,species,Common Buzzard,Buteo buteo,,"Strada Boschetto Plaja, Catania, Sicilia",IT-82,11 Oct 2026,L78451725,S401298129,,1
+39,21612,species,Eurasian Jackdaw,Coloeus monedula,,"99 Via Plinio, Pompei, Campania",IT-72,09 Oct 2026,L78326562,S400453019,,1
+40,27986,species,European Starling,Sturnus vulgaris,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,06 Oct 2026,L78179664,S399741592,,1
+41,25217,species,Cetti's Warbler,Cettia cetti,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,06 Oct 2026,L78179664,S399749166,,1
+42,21440,species,Eurasian Jay,Garrulus glandarius,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,06 Oct 2026,L78179664,S399721929,,1
+43,2055,species,Eurasian Collared-Dove,Streptopelia decaocto,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,06 Oct 2026,L78179664,S399707044,,1
+44,1909,species,Common Wood-Pigeon,Columba palumbus,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,06 Oct 2026,L78179664,S399726793,,1
+45,31787,species,Italian Sparrow,Passer italiae,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,05 Oct 2026,L78179664,S399389860,,1
+46,29444,species,European Robin,Erithacus rubecula,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,05 Oct 2026,L78179664,S399430343,,1
+47,22213,species,Eurasian Blue Tit,Cyanistes caeruleus,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,05 Oct 2026,L78179664,S399430223,,1
+48,21677,species,Hooded Crow,Corvus cornix,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,05 Oct 2026,L78179664,S399402641,,1
+49,12902,species,Monk Parakeet,Myiopsitta monachus,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,05 Oct 2026,L78179664,S399455285,N,1
+50,6596,species,Yellow-legged Gull,Larus michahellis,,"48 Via del Castro Pretorio, Roma, Lazio",IT-62,05 Oct 2026,L78179664,S399402771,,1
+51,28969,species,Dark-sided Flycatcher,Muscicapa sibirica,,Victoria Peak Tram,HK-,03 Oct 2026,L1783312,S398923175,,1
+52,30344,species,Scarlet-backed Flowerpecker,Dicaeum cruentatum,,"19 Cotton Tree Drive, Hong Kong Island",HK-,30 Sep 2026,L74994958,S397680335,,1
+53,31992,species,Richard's Pipit,Anthus richardi,,Kwai Chung Park and Gin Drinkers Bay Cricket Ground 葵涌公園及醉酒灣板球場,HK-,26 Sep 2026,L57886418,S396380425,,1
+54,29588,species,Siberian Blue Robin,Larvivora cyane,,King's Park Recreation Ground 京士柏公園,HK-,25 Sep 2026,L2740358,S396385609,,1
+55,31940,species,Eastern Yellow Wagtail,Motacilla tschutschensis,,New Territories,HK-,20 Sep 2026,L77510422,S394924250,,1
+56,28977,species,Asian Brown Flycatcher,Muscicapa dauurica,,Lai Chi Kok Park 荔枝角公園,HK-,13 Sep 2026,L4846143,S392386881,,1
+57,3394,species,Plaintive Cuckoo,Cacomantis merulinus,,Lai Chi Kok Park 荔枝角公園,HK-,12 Sep 2026,L4846143,S391995960,,1
+58,25050,species,Arctic Warbler,Phylloscopus borealis,,King's Park Recreation Ground 京士柏公園,HK-,09 Sep 2026,L2740358,S391224682,,1
+59,20825,species,Amur Paradise-Flycatcher,Terpsiphone incei,,King's Park Recreation Ground 京士柏公園,HK-,09 Sep 2026,L2740358,S391215134,,1
+60,26949,species,Greater Necklaced Laughingthrush,Pterorhinus pectoralis,,Hong Kong Island,HK-,06 Sep 2026,L76768022,S390251988,N,1
+61,3169,species,Lesser Coucal,Centropus bengalensis,,"1 Farm Road, Kowloon",HK-,30 Aug 2026,L76430104,S388207789,,1
+62,26701,species,Silver-eared Mesia,Leiothrix argentauris,,Tai Po Kau Nature Reserve 大埔滘自然護理區,HK-,27 Aug 2026,L1987536,S387298103,N,1
+63,22326,species,Yellow-cheeked Tit,Machlolophus spilonotus,,Tai Po Kau Nature Reserve 大埔滘自然護理區,HK-,27 Aug 2026,L1987536,S387297698,N,1
+64,19138,species,White-bellied Erpornis,Erpornis zantholeuca,,Tai Po Kau Nature Reserve 大埔滘自然護理區,HK-,27 Aug 2026,L1987536,S387298004,,1
+65,18685,species,Gray-chinned Minivet,Pericrocotus solaris,,Tai Po Kau Nature Reserve 大埔滘自然護理區,HK-,27 Aug 2026,L1987536,S387297611,,1
+66,32617,species,Yellow-fronted Canary,Crithagra mozambica,,Cyberport Waterfront Park 數碼港海濱公園,HK-,23 Aug 2026,L3071200,S386067162,P,1
+67,27051,species,Velvet-fronted Nuthatch,Sitta frontalis,,New Territories,HK-,22 Aug 2026,L76012283,S385676773,N,1
+68,20532,species,Black Drongo,Dicrurus macrocercus,,Lai Chi Kok Park 荔枝角公園,HK-,21 Aug 2026,L4846143,S385346505,,1
+69,21564,species,Oriental Magpie,Pica serica,,Long Valley 塱原,HK-,20 Aug 2026,L1772531,S385088015,,1
+70,7784,species,Eastern Cattle-Egret,Ardea coromanda,,Long Valley 塱原,HK-,20 Aug 2026,L1772531,S385103822,,1
+71,6193,species,Common Greenshank,Tringa nebularia,,Long Valley 塱原,HK-,20 Aug 2026,L1772531,S385085717,,1
+72,6178,species,Wood Sandpiper,Tringa glareola,,Long Valley 塱原,HK-,20 Aug 2026,L1772531,S385084806,,1
+73,5500,species,Eurasian Moorhen,Gallinula chloropus,,Long Valley 塱原,HK-,20 Aug 2026,L1772531,S385091662,,1
+74,21712,species,Collared Crow,Corvus torquatus,,"33 Hoi Tai Street, Hong Kong Island",HK-,19 Aug 2026,L75871901,S384843752,,1
+75,6166,species,Common Sandpiper,Actitis hypoleucos,,Shau Kei Wan Typhoon Shelter 筲箕灣避風塘,HK-,19 Aug 2026,L55369845,S384921995,,1
+76,18712,species,Scarlet Minivet,Pericrocotus speciosus,,"Hoi Tai Street, Hong Kong Island",HK-,16 Aug 2026,L75718263,S383946210,,1
+77,24871,species,Sooty-headed Bulbul,Pycnonotus aurigaster,,"4號 Tai Koo Wan Road, Hong Kong Island",HK-,10 Aug 2026,L75350695,S381837034,,1
+79,31960,species,White Wagtail,Motacilla alba,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,09 Aug 2026,L1058784,S381473013,,1
+80,23368,species,Yellow-bellied Prinia,Prinia flaviventris,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,09 Aug 2026,L1058784,S381473175,,1
+81,5590,species,White-breasted Waterhen,Amaurornis phoenicurus,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,09 Aug 2026,L1058784,S381473292,,1
+82,7699,species,Pacific Reef-Heron,Egretta sacra,,Cheung Chau,HK-,08 Aug 2026,L69285793,S381035750,,1
+83,6808,species,Black-naped Tern,Sterna sumatrana,,Cheung Chau,HK-,08 Aug 2026,L69285793,S381011048,,1
+84,6723,species,Bridled Tern,Onychoprion anaethetus,,Cheung Chau,HK-,08 Aug 2026,L69285793,S381068755,,1
+85,6811,species,Roseate Tern,Sterna dougallii,,Cheung Chau 長洲,HK-,08 Aug 2026,L9821751,S381016077,,1
+86,9981,species,Common Kingfisher,Alcedo atthis,,"19 Cotton Tree Drive, Hong Kong Island",HK-,04 Aug 2026,L74994958,S379814301,,1
+87,2186,species,Asian Emerald Dove,Chalcophaps indica,,Lung Fu Shan Environmental Center/Hatton Rd,HK-,03 Aug 2026,L4836438,S379477988,,1
+88,3150,species,Greater Coucal,Centropus sinensis,,"158 Kau Pui Lung Road, Kowloon",HK-,30 Jul 2026,L74655837,S377897645,,1
+89,8195,species,Besra,Tachyspiza virgata,,"24～28 Mount Austin Road, Hong Kong Island",HK-,21 Jul 2026,L74070411,S374636179,,1
+90,26852,species,Chinese Hwamei,Garrulax canorus,,The Peak Tower 凌霄閣,HK-,21 Jul 2026,L3706658,S374660967,,1
+91,31319,species,Scaly-breasted Munia,Lonchura punctulata,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373343117,,1
+92,23394,species,Plain Prinia,Prinia inornata,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373366767,,1
+93,21167,species,Long-tailed Shrike,Lanius schach,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373369695,,1
+94,20577,species,Hair-crested Drongo,Dicrurus hottentottus,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373392195,,1
+95,10149,species,White-throated Kingfisher,Halcyon smyrnensis,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373392523,,1
+96,7803,species,Gray Heron,Ardea cinerea,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373392741,,1
+97,7775,species,Chinese Pond-Heron,Ardeola bacchus,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373393000,,1
+98,7636,species,Cinnamon Bittern,Botaurus cinnamomeus,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373366459,,1
+99,5801,species,Black-winged Stilt,Himantopus himantopus,,Hong Kong Wetland Park--Walking Paths 香港濕地公園--園區步道,HK-,18 Jul 2026,L1058784,S373390567,,1
+100,8145,species,Crested Goshawk,Lophospiza trivirgata,,mosque junction,HK-,11 Jul 2026,L73094092,S370514362,,1
+101,30792,species,Fork-tailed Sunbird,Aethopyga christinae,,peak,HK-,07 Jul 2026,L72705581,S368821428,,1
+102,28031,species,Red-billed Starling,Spodiopsar sericeus,,Kowloon park,HK-,05 Jul 2026,L71971975,S367920669,,1
+103,4164,species,Pacific Swift,Apus pacificus,,Kowloon park,HK-,05 Jul 2026,L71971975,S367907167,,1
+104,12424,species,Alexandrine Parakeet,Psittacula eupatria,5,Kowloon park,HK-,30 Jun 2026,L71971975,S365692025,N,1
+105,22294,species,Asian Tit,Parus cinereus,,cathedral,HK-,30 Jun 2026,L71959444,S365635795,,1
+106,4173,species,Little Swift,Apus affinis,,ktown,HK-,28 Jun 2026,L71732959,S364633373,,1
+107,23252,species,Common Tailorbird,Orthotomus sutorius,,peak,HK-,28 Jun 2026,L71725800,S364604222,,1
+108,28064,species,Crested Myna,Acridotheres cristatellus,,statue square,HK-,24 Jun 2026,L71258520,S362465205,,1
+109,25733,species,Swinhoe's White-eye,Zosterops simplex,,bowen re,HK-,21 Jun 2026,L70898924,S360798182,,1
+110,31337,species,White-rumped Munia,Lonchura striata,,Cheung Chau,HK-,07 Jun 2026,L69285793,S353731996,,1
+111,28019,species,White-shouldered Starling,Sturnia sinensis,,Cheung Chau,HK-,07 Jun 2026,L69285793,S353745044,,1
+112,24292,species,Barn Swallow,Hirundo rustica,,Cheung Chau,HK-,07 Jun 2026,L69285793,S353746728,,1
+113,21685,species,Large-billed Crow,Corvus macrorhynchos,,Cheung Chau,HK-,07 Jun 2026,L69285793,S353737626,,1
+114,28619,species,Chinese Blackbird,Turdus mandarinus,,tuen mun park,HK-,31 May 2026,L68464011,S349962164,,1
+115,26948,species,Masked Laughingthrush,Pterorhinus perspicillatus,,tuen mun park,HK-,31 May 2026,L68464011,S349955272,,1
+116,7795,species,Medium Egret,Ardea intermedia,,tuen mun park,HK-,31 May 2026,L68464011,S349970035,,1
+117,7787,species,Great Egret,Ardea alba,,tuen mun park,HK-,31 May 2026,L68464011,S349967350,,1
+118,7708,species,Little Egret,Egretta garzetta,,tuen mun park,HK-,31 May 2026,L68464011,S349966893,,1
+119,7658,species,Black-crowned Night Heron,Nycticorax nycticorax,,tuen mun park,HK-,31 May 2026,L68464011,S349962951,,1
+120,3298,species,Asian Koel,Eudynamys scolopaceus,,tuen mun park,HK-,31 May 2026,L68464011,S349962499,,1
+121,29626,species,Chinese Whistling-Thrush,Myophonus caeruleus,,soccer pitch,HK-,27 May 2026,L62567987,S347529718,,1
+122,8406,species,Black Kite,Milvus migrans,,soccer pitch,HK-,27 May 2026,L62567987,S347535737,,1
+123,28007,species,Black-collared Starling,Gracupica nigricollis,,work,HK-,18 May 2026,L66721012,S341492338,,1
+124,24817,species,Light-vented Bulbul,Pycnonotus sinensis,,work,HK-,18 May 2026,L66721012,S341492710,,1
+125,12276,species,Long-billed Corella,Cacatua tenuirostris,,carlton park,AU-VIC,13 May 2026,L66040837,S338086556,,1
+126,656,species,Chestnut Teal,Anas castanea,,carlton park,AU-VIC,13 May 2026,L66040837,S338085326,,1
+127,543,species,Pacific Black Duck,Anas superciliosa,,carlton park,AU-VIC,13 May 2026,L66040837,S338085376,,1
+128,467,species,Maned Duck,Chenonetta jubata,,carlton park,AU-VIC,13 May 2026,L66040837,S338085244,,1
+129,6505,species,Silver Gull,Chroicocephalus novaehollandiae,,latrobe,AU-VIC,13 May 2026,L66020179,S338062992,,1
+130,5516,species,Dusky Moorhen,Gallinula tenebrosa,,latrobe,AU-VIC,13 May 2026,L66020179,S337972876,,1
+131,19911,species,Black Currawong,Strepera fuliginosa,,home,AU-TAS,11 May 2026,L61036643,S336982544,,1
+132,18195,species,Crescent Honeyeater,Phylidonyris pyrrhopterus,,home,AU-TAS,11 May 2026,L61036643,S336964475,,1
+133,19915,species,Gray Currawong,Strepera versicolor,,home,AU-TAS,10 May 2026,L61036643,S336042602,,1
+134,12293,species,Sulphur-crested Cockatoo,Cacatua galerita,,home,AU-TAS,10 May 2026,L61036643,S336039279,,1
+135,31772,species,House Sparrow,Passer domesticus,,North hobart,AU-TAS,08 May 2026,L64384991,S334323822,N,1
+136,21709,species,Forest Raven,Corvus tasmanicus,,North hobart,AU-TAS,08 May 2026,L64384991,S334324101,,1
+137,18198,species,New Holland Honeyeater,Phylidonyris novaehollandiae,,North hobart,AU-TAS,08 May 2026,L64384991,S334320159,,1
+138,12560,species,Green Rosella,Platycercus caledonicus,,home,AU-TAS,08 May 2026,L61036643,S334335080,,1
+139,12762,species,Rainbow Lorikeet,Trichoglossus moluccanus,,taroona,AU-TAS,03 May 2026,L64746506,S331409372,,1
+140,12256,species,Galah,Eolophus roseicapilla,,taroona,AU-TAS,03 May 2026,L64746506,S331409135,,1
+141,20484,species,Gray Fantail,Rhipidura albiscapa,,"137 Liverpool Street, Hobart, Tasmania",AU-TAS,02 May 2026,L76487554,S388561073,,1
+142,12573,species,Eastern Rosella,Platycercus eximius,,North hobart,AU-TAS,30 Apr 2026,L64384991,S329688402,,1
+143,17955,species,Little Wattlebird,Anthochaera chrysoptera,,john st,AU-TAS,29 Apr 2026,L61034024,S329238948,,1
+144,5488,species,Tasmanian Nativehen,Tribonyx mortierii,,john st,AU-TAS,29 Apr 2026,L61034024,S329239087,,1
+145,18465,species,Scrubtit,Acanthornis magna,,mount field,AU-TAS,27 Apr 2026,L64113222,S328287251,,1
+146,18237,species,Strong-billed Honeyeater,Melithreptus validirostris,,mount field,AU-TAS,27 Apr 2026,L64113222,S328254697,,1
+147,385,species,Black Swan,Cygnus atratus,,spotlight,AU-TAS,27 Apr 2026,L64104991,S328220106,,1
+148,28033,species,Common Myna,Acridotheres tristis,,singapore,SG-,25 Apr 2026,L63819845,S326826372,,1
+149,21620,species,House Crow,Corvus splendens,,singapore,SG-,25 Apr 2026,L63819845,S326826902,N,1
+150,19732,species,Black-naped Oriole,Oriolus chinensis,,singapore,SG-,25 Apr 2026,L63819845,S326826150,,1
+151,1642,species,Red Junglefowl,Gallus gallus,,singapore,SG-,25 Apr 2026,L63819845,S326826607,N,1
+152,12284,species,Yellow-crested Cockatoo,Cacatua sulphurea,,soccer pitch,HK-,12 Apr 2026,L62567987,S320463567,N,1
+153,28678,species,Eurasian Blackbird,Turdus merula,,home,AU-TAS,28 Mar 2026,L61036643,S313746303,N,1
+154,5931,species,Masked Lapwing,Vanellus miles,,town,AU-TAS,28 Mar 2026,L61145439,S313746039,,1
+155,17965,species,Yellow Wattlebird,Anthochaera paradoxa,,home,AU-TAS,26 Mar 2026,L61036643,S313186309,,1
+156,18498,species,Brown Thornbill,Acanthiza pusilla,,john st,AU-TAS,26 Mar 2026,L61034024,S313173053,,1
+157,18494,species,Tasmanian Thornbill,Acanthiza ewingii,,john st,AU-TAS,26 Mar 2026,L61034024,S313173222,,1
+158,6576,species,Kelp Gull,Larus dominicanus,,john st,AU-TAS,26 Mar 2026,L61034024,S313172887,,1
+159,21044,species,Magpie-lark,Grallina cyanoleuca,,Marki,AU-ACT,24 Mar 2026,L60912457,S312558548,,1
+160,19904,species,Pied Currawong,Strepera graculina,,Marki,AU-ACT,24 Mar 2026,L60912457,S312558093,,1
+161,19890,species,Australian Magpie,Gymnorhina tibicen,,Marki,AU-ACT,24 Mar 2026,L60912457,S312557722,,1
+162,17903,species,Noisy Miner,Manorina melanocephala,,Marki,AU-ACT,24 Mar 2026,L60912457,S312559035,,1
+163,17765,species,Superb Fairywren,Malurus cyaneus,,Marki,AU-ACT,24 Mar 2026,L60912457,S312578576,,1
+164,12561,species,Crimson Rosella,Platycercus elegans,,Marki,AU-ACT,24 Mar 2026,L60912457,S312558762,,1
+165,2236,species,Crested Pigeon,Ocyphaps lophotes,,Marki,AU-ACT,24 Mar 2026,L60912457,S312558389,,1
+166,26936,species,Black-throated Laughingthrush,Pterorhinus chinensis,,Trail1,HK-,15 Mar 2026,L60265378,S309341368,N,1
+167,31841,species,Eurasian Tree Sparrow,Passer montanus,,Bowen rd,HK-,01 Mar 2026,L59389914,S304844812,,1
+168,2088,species,Spotted Dove,Spilopelia chinensis,,Bowen rd,HK-,01 Mar 2026,L59389914,S304844597,,1
+169,21506,species,Red-billed Blue-Magpie,Urocissa erythroryncha,,Wan Chai,HK-,01 Mar 2026,L59392420,S304858290,,1
+170,1875,species,Rock Pigeon,Columba livia,,Wan Chai,HK-,01 Mar 2026,L59392420,S304858190,N,1
+171,29185,species,Oriental Magpie-Robin,Copsychus saularis,,Prince's Terrace,HK-,28 Feb 2026,L59300091,S304413948,,1
+172,24839,species,Red-whiskered Bulbul,Pycnonotus jocosus,,Prince's Terrace,HK-,28 Feb 2026,L59300091,S304437166,,1
+173,8121,species,Wedge-tailed Eagle,Aquila audax,,opossum bay,AU-TAS,30 Dec 2025,L76486810,S388555987,,1
+174,2230,species,Common Bronzewing,Phaps chalcoptera,,up back,AU-TAS,11 Dec 2025,L76486652,S388555039,,1
+175,465,species,Mandarin Duck,Aix galericulata,,"29 Eringerstrasse, München, Bayern",DE-BY,21 Sep 2025,L76486724,S388555475,N,1
+176,5830,species,Pied Oystercatcher,Haematopus longirostris,,cremorne,AU-TAS,17 Jun 2025,L76486574,S388554683,,1
+177,10097,species,Laughing Kookaburra,Dacelo novaeguineae,,old farm rd,AU-TAS,15 Jun 2025,L76486523,S388554372,N,1
+178,24289,species,Welcome Swallow,Hirundo neoxena,,"101 Sheridan Street, Cairns City, Queensland",AU-QLD,21 Feb 2025,L76487119,S388557897,,1
+179,685,species,Common Pochard,Aythya ferina,,"45 2 Chome, Suginami City, Tokyo",JP-13,04 Feb 2025,L76360697,S387791984,,1
+180,520,species,Eurasian Wigeon,Mareca penelope,,"45 2 Chome, Suginami City, Tokyo",JP-13,04 Feb 2025,L76360719,S387792114,,1
+181,19870,species,Gray Butcherbird,Cracticus torquatus,,tindy,AU-TAS,03 Nov 2024,L76486461,S388554069,,1
+182,21674,species,Carrion Crow,Corvus corone,,Trafalgar Square,GB-ENG,29 Mar 2024,L6011205,S387794542,,1
+183,21565,species,Eurasian Magpie,Pica pica,,Trafalgar Square,GB-ENG,29 Mar 2024,L6011205,S387794326,,1
+184,12431,species,Rose-ringed Parakeet,Psittacula krameri,,Trafalgar Square,GB-ENG,29 Mar 2024,L6011205,S387794993,N,1
+185,7859,species,Australian Pelican,Pelecanus conspicillatus,,"8 Port Road, Boat Harbour, Tasmania",AU-TAS,27 Jun 2023,L76486408,S388553788,,1
+186,17598,species,Superb Lyrebird,Menura novaehollandiae,,"130 Bruce Rd, Mudgee, New South Wales",AU-NSW,19 Apr 2022,L76487373,S388559914,,1
+37,453,species,Muscovy Duck,Cairina moschata,,"38 Via Pardo, Catania, Sicilia",IT-82,11 Oct 2026,L78465497,S401403968,X,0
+78,27973,species,Common Hill Myna,Gracula religiosa,,"Gloucester Road, Hong Kong Island",HK-,10 Aug 2026,L75372822,S381968728,X,0
