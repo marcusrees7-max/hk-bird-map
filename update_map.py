@@ -86,7 +86,7 @@ def upsert_github_file(
 
 def build_map_html(target_sightings: pd.DataFrame) -> str:
   hk_map = folium.Map(location=[22.3193, 114.1694], zoom_start=11)
-  recency_windows = [2, 5, 10, 20]
+  recency_windows = [1, 2, 3, 7, 14, 30]
 
   sightings_dated = target_sightings.copy()
   sightings_dated["date"] = pd.to_datetime(sightings_dated["date"])
