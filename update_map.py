@@ -123,7 +123,7 @@ def build_map_html(target_sightings: pd.DataFrame) -> str:
       markers.append({
           "lat": float(row["lat"]),
           "lng": float(row["lng"]),
-          "radius": float(1 + 3 * count**0.5),
+          "radius": float(2 + 3 * count**0.5),
           "popup": popup_html,
       })
     windows_data[str(days_back)] = markers
