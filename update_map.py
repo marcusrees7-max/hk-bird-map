@@ -124,7 +124,7 @@ def build_region_switcher_html(current_loc: dict) -> str:
   return f"""
 <div id="region-switcher" style="
     position: fixed;
-    top: 24px;
+    bottom: 24px;
     left: 54px;
     z-index: 9999;
     background: white;
