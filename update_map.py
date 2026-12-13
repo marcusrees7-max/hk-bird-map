@@ -28,7 +28,7 @@ LOCATIONS = [
     {
         "name": "Hobart",
         "slug": "hobart",
-        "region_code": "AU-TAS-HOB",
+        "region_code": "AU-TAS",
         "center": [-42.8821, 147.3272],
         "zoom": 11,
         "output_html": "hobart_sightings_map.html",
