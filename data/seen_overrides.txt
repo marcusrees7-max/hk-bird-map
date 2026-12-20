@@ -1,2 +1,4 @@
 # Common names (case-insensitive) to exclude from Targets
 Tasmanian Nativehen
+Musk Lorikeet
+European Greenfinch
