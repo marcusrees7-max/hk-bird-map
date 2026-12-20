@@ -9,6 +9,7 @@ on:
       - "data/ebird_world_life_list.csv"
       - "build_maps.py"
       - "config.py"
+      - "data/seen_overrides.txt"
 
 permissions:
   contents: write
