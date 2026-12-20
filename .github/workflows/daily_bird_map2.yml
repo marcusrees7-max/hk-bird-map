@@ -1,4 +1,4 @@
-name: Daily Bird Map Update
+name: Daily Bird Map Update 2
 
 on:
   schedule:
