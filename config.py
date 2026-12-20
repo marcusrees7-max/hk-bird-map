@@ -9,6 +9,8 @@ BRANCH = "main"
 LIFE_LIST_REPO_PATH = "data/ebird_world_life_list.csv"
 INDEX_REPO_PATH = "index.html"
 
+OVERRIDES_REPO_PATH = "data/seen_overrides.txt"
+
 LOCATIONS = [
     {
         "name": "Hong Kong",
