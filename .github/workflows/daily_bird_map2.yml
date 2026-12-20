@@ -1,0 +1,41 @@
+name: Daily Bird Map Update
+
+on:
+  schedule:
+    - cron: "0 22 * * *" # 06:00 AM HKT daily
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/ebird_world_life_list.csv"
+      - "build_maps.py"
+      - "config.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update-map:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install pandas requests folium
+
+      - name: Fetch latest eBird sightings
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          EBIRD_API_KEY: ${{ secrets.EBIRD_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python load_sightings.py
+
+      - name: Build HTML maps
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python build_maps.py
