@@ -269,6 +269,17 @@ def main() -> None:
   my_life_list_df = pd.read_csv(io.BytesIO(life_list_bytes))
   my_seen_species = set(my_life_list_df["Scientific Name"])
 
+ overrides_bytes, _ = fetch_github_file(
+    OVERRIDES_REPO_PATH, gh_headers, github_token
+ )
+ override_common_names = set()
+ if overrides_bytes:
+   override_common_names = {
+       line.strip().lower()
+       for line in overrides_bytes.decode("utf-8").splitlines()
+       if line.strip() and not line.strip().startswith("#")
+ }
+  
   for loc in LOCATIONS:
     print(f"--- Building map for {loc['name']} ---")
     sightings_bytes, _ = fetch_github_file(
@@ -281,8 +292,9 @@ def main() -> None:
       all_sightings["date"] = all_sightings["obsDt"].dt.date
 
       target_sightings = all_sightings[
-          ~all_sightings["sciName"].isin(my_seen_species)
-      ].reset_index(drop=True)
+    ~all_sightings["sciName"].isin(my_seen_species)
+    & ~all_sightings["comName"].str.lower().isin(override_common_names)
+].reset_index(drop=True)
     else:
       all_sightings = pd.DataFrame()
       target_sightings = pd.DataFrame()
