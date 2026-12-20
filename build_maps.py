@@ -7,6 +7,7 @@ import pandas as pd
 from config import (
     INDEX_REPO_PATH,
     LIFE_LIST_REPO_PATH,
+    OVERRIDES_REPO_PATH, 
     LOCATIONS,
     fetch_github_file,
     get_github_sha,
