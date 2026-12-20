@@ -269,16 +269,16 @@ def main() -> None:
   my_life_list_df = pd.read_csv(io.BytesIO(life_list_bytes))
   my_seen_species = set(my_life_list_df["Scientific Name"])
 
- overrides_bytes, _ = fetch_github_file(
-    OVERRIDES_REPO_PATH, gh_headers, github_token
- )
- override_common_names = set()
- if overrides_bytes:
-   override_common_names = {
-       line.strip().lower()
-       for line in overrides_bytes.decode("utf-8").splitlines()
-       if line.strip() and not line.strip().startswith("#")
- }
+  overrides_bytes, _ = fetch_github_file(
+     OVERRIDES_REPO_PATH, gh_headers, github_token
+  )
+  override_common_names = set()
+  if overrides_bytes:
+    override_common_names = {
+        line.strip().lower()
+        for line in overrides_bytes.decode("utf-8").splitlines()
+        if line.strip() and not line.strip().startswith("#")
+  }
   
   for loc in LOCATIONS:
     print(f"--- Building map for {loc['name']} ---")
