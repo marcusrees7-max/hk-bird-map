@@ -1,20 +1,26 @@
 import io
+import json
 import time
 import pandas as pd
 import requests
-import json
-
-STATE_REPO_PATH = "data/fetch_state.json"
 
 from config import (
     LOCATIONS,
     fetch_github_file,
+    get_github_sha,
     require_env,
     upsert_github_file,
 )
 
-def _load_fetch_state(gh_headers: dict, github_token: str) -> tuple[dict[str, str], str | None]:
-    state_bytes, state_sha = fetch_github_file(STATE_REPO_PATH, gh_headers, github_token)
+STATE_REPO_PATH = "data/fetch_state.json"
+
+
+def _load_fetch_state(
+    gh_headers: dict, github_token: str
+) -> tuple[dict[str, str], str | None]:
+    state_bytes, state_sha = fetch_github_file(
+        STATE_REPO_PATH, gh_headers, github_token
+    )
     if not state_bytes:
         return {}, state_sha
     try:
@@ -23,7 +29,9 @@ def _load_fetch_state(gh_headers: dict, github_token: str) -> tuple[dict[str, st
         return {}, state_sha
 
 
-def _save_fetch_state(state: dict[str, str], state_sha: str | None, gh_headers: dict) -> str | None:
+def _save_fetch_state(
+    state: dict[str, str], state_sha: str | None, gh_headers: dict
+) -> str | None:
     payload = json.dumps(state, indent=2, sort_keys=True).encode("utf-8")
     upsert_github_file(
         path=STATE_REPO_PATH,
@@ -34,34 +42,36 @@ def _save_fetch_state(state: dict[str, str], state_sha: str | None, gh_headers: 
     )
     return get_github_sha(STATE_REPO_PATH, gh_headers)
 
-def fetch_region_sightings(
-    loc: dict,
-    ebird_headers: dict[str, str],
-    gh_headers: dict[str, str],
-    github_token: str,
-) -> None:
-  print(f"--- Fetching {loc['name']} ({loc['region_code']}) ---")
 
-  sightings_bytes, sightings_sha = fetch_github_file(
-      loc["output_csv"], gh_headers, github_token
-  )
+def update_location_sightings(
+    loc: dict,
+    ebird_headers: dict,
+    gh_headers: dict,
+    github_token: str,
+    fetch_state: dict[str, str],
+) -> None:
+    sightings_bytes, sightings_sha = fetch_github_file(
+        loc["output_csv"], gh_headers, github_token
+    )
 
     if sightings_bytes:
         sightings_df = pd.read_csv(io.BytesIO(sightings_bytes))
-        sightings_df["obsDt"] = pd.to_datetime(sightings_df["obsDt"], format="mixed")
+        sightings_df["obsDt"] = pd.to_datetime(
+            sightings_df["obsDt"], format="mixed"
+        )
     else:
         sightings_df = pd.DataFrame()
-    
+
     now_utc = pd.Timestamp.now(tz="UTC")
     last_run_iso = fetch_state.get(loc["slug"])
-    
+
     if not sightings_df.empty and last_run_iso:
         last_run_utc = pd.Timestamp(last_run_iso)
         days_since_run = (now_utc - last_run_utc).total_seconds() / 86400
         days_back = min(30, max(2, int(days_since_run) + 1))
     else:
         days_back = 30
-    
+
     params = {"back": days_back, "includeProvisional": True}
     recent_url = f"https://api.ebird.org/v2/data/obs/{loc['region_code']}/recent"
     recent_response = requests.get(
@@ -69,13 +79,13 @@ def fetch_region_sightings(
     )
     recent_response.raise_for_status()
     recent_json = recent_response.json()
-    
+
     if recent_json:
         recent_df = pd.DataFrame(recent_json)
         unique_codes = list(recent_df["speciesCode"].unique())
     else:
         unique_codes = []
-    
+
     sightings: list[dict] = []
     for i, sc in enumerate(unique_codes, start=1):
         sc_url = f"{recent_url}/{sc}"
@@ -87,18 +97,18 @@ def fetch_region_sightings(
         time.sleep(0.5)
         if i % 20 == 0:
             print(f"[{loc['slug']}] {i}/{len(unique_codes)} species queried")
-    
+
     new_sightings_df = pd.DataFrame(sightings)
     frames = [
         df.drop(columns=["loc"], errors="ignore")
         for df in (sightings_df, new_sightings_df)
         if not df.empty
     ]
-    
+
     if not frames:
         print(f"[{loc['slug']}] No sightings found.")
         return
-    
+
     combined_df = pd.concat(frames, ignore_index=True)
     combined_df["obsDt"] = pd.to_datetime(combined_df["obsDt"], format="mixed")
     sightings_df = (
@@ -108,11 +118,11 @@ def fetch_region_sightings(
         .sort_values("obsDt")
         .reset_index(drop=True)
     )
-    
+
     export_df = sightings_df.copy()
     export_df["obsDt"] = export_df["obsDt"].dt.strftime("%Y-%m-%d %H:%M")
     sightings_csv_bytes = export_df.to_csv(index=False).encode("utf-8")
-    
+
     upsert_github_file(
         path=loc["output_csv"],
         raw_bytes=sightings_csv_bytes,
@@ -120,10 +130,13 @@ def fetch_region_sightings(
         gh_headers=gh_headers,
         sha=sightings_sha,
     )
-    print(f"Updated {loc['output_csv']} ({len(sightings_df)} rows, back={days_back}).")
-    
+    print(
+        f"Updated {loc['output_csv']} ({len(sightings_df)} rows, back={days_back})."
+    )
+
     # Only record success after the CSV commit succeeds
     fetch_state[loc["slug"]] = now_utc.isoformat()
+
 
 def main() -> None:
     ebird_api_key = require_env("EBIRD_API_KEY")
@@ -148,5 +161,6 @@ def main() -> None:
         )
         state_sha = _save_fetch_state(fetch_state, state_sha, gh_headers)
 
+
 if __name__ == "__main__":
-  main()
+    main()
