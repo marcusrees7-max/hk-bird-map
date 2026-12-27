@@ -68,7 +68,7 @@ def update_location_sightings(
     if not sightings_df.empty and last_run_iso:
         last_run_utc = pd.Timestamp(last_run_iso)
         days_since_run = (now_utc - last_run_utc).total_seconds() / 86400
-        days_back = min(30, max(2, int(days_since_run) + 1))
+        days_back = min(30, max(30, int(days_since_run) + 1))
     else:
         days_back = 30
 
