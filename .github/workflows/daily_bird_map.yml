@@ -2,7 +2,7 @@ name: Daily Bird Map Update
 
 on:
   schedule:
-    - cron: "0 22,0,2,4,6,8,10,12 * * *" # Every 2 hrs, 06:00–20:00 HKT
+    - cron: "2 22,0,2,4,6,8,10,12 * * *" # Every 2 hrs, 06:00–20:00 HKT
   workflow_dispatch:
   push:
     paths:
