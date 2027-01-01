@@ -1,4 +1,4 @@
-# Common names (case-insensitive) to exclude from Targets
+no# Common names (case-insensitive) to exclude from Targets
 Tasmanian Nativehen
 Musk Lorikeet
 European Greenfinch
@@ -9,3 +9,9 @@ Golden Whistler
 Spotted Pardalote
 Peregrine Falcon
 Yellow-rumped Thornbill
+Yellow-throated Honeyeater
+Buff-banded Rail
+Pacific Emerald Dove
+Blue-billed White Tern
+Sooty Tern
+Lord Howe Woodhen
